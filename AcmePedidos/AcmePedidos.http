@@ -1,0 +1,6 @@
+@AcmePedidos_HostAddress = http://localhost:5267
+
+GET {{AcmePedidos_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
